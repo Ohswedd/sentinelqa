@@ -41,7 +41,7 @@ dev = [
     "pillow==11.0.0",
     # : RS256 JWT signing for the Vertex AI provider. See
     # engine/pyproject.toml for the dependency rationale.
-    "cryptography==45.0.1",
+    "cryptography==48.0.1",
     # phase 37 (v1.7.0): mutation testing on critical paths.
     # Used by `make mutation`; not required for the standard test suite.
     "mutmut==2.4.4",
