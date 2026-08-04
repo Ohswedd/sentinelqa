@@ -44,7 +44,7 @@ dependencies = [
     # or `google-cloud-aiplatform`; the canonical PyCA `cryptography`
     # library is the minimal dependency that lets us sign a JWT against
     # a service-account key file.
-    "cryptography==45.0.1",
+    "cryptography==50.0.0",
 ]
 
 [project.urls]
